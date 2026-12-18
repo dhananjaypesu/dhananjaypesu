@@ -48,11 +48,36 @@ respond to search effort at all** — flat across 16× the work — because the 
 codes, not the graph walk. Rescoring survivors exactly turns the same curve into 0.26 → 0.96. Two
 independent error sources, and only one of them is worth spending on.
 
+### Open source
+
+**18 pull requests merged** into seven projects I don't own. Most started as a bug I hit while using the tool:
+
+| Project | Merged | What I changed |
+|---|---|---|
+| **[teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux)** ★5.3k | [1](https://github.com/IsmaelMartinez/teams-for-linux/pull/2893) | *Open config file* and *Open config folder* in the Settings menu |
+| **[mockagents](https://github.com/mockagents/mockagents)** | [5](https://github.com/mockagents/mockagents/pulls?q=is%3Apr+is%3Amerged+author%3Adhananjaypesu) | Kept recorded cassettes loadable after a torn final line, skipped oversized lines instead of failing the whole import, stopped logging connection faults as HTTP 200, added `--redact` to imports |
+| **[Opencollab-mcp](https://github.com/prakhar1605/Opencollab-mcp)** | [5](https://github.com/prakhar1605/Opencollab-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Adhananjaypesu) | Told a rate-limited 403 apart from a denied one, reused one HTTP client instead of one per request, fixed both GitHub search queries |
+| **[pharos-cli](https://github.com/Wpnx330/pharos-cli)** | [3](https://github.com/Wpnx330/pharos-cli/pulls?q=is%3Apr+is%3Amerged+author%3Adhananjaypesu) | `--version` on the root command, end-to-end tests for search flags, a changelog |
+| **[Podiom](https://github.com/Podiom/Podiom)** | [2](https://github.com/Podiom/Podiom/pulls?q=is%3Apr+is%3Amerged+author%3Adhananjaypesu) | Documented the undocumented CLI commands |
+| **[lyftr](https://github.com/Cawlumm/lyftr)** ★384 | [1](https://github.com/Cawlumm/lyftr/pull/139) | Normalised saved food names so one food is one favourite |
+| **[teapot-lang](https://github.com/Sim20004/teapot-lang)** | [1](https://github.com/Sim20004/teapot-lang/pull/13) | `--version` for the interpreter CLI |
+
+### Also built
+
+| Project | What it is |
+|---|---|
+| **[minikv](https://github.com/dhananjaypesu/minikv)** | Redis-style key-value store in C11 — hash table from scratch, atomic-rename persistence, tested under AddressSanitizer and UBSan |
+| **[pollcast](https://github.com/dhananjaypesu/pollcast)** | Live polls and audience Q&A for lectures and fests — the room joins by code or QR, results update on every screen in real time |
+| **[churn-retention-ml](https://github.com/dhananjaypesu/churn-retention-ml)** | Churn model that decides *whom to call* on a fixed budget — **2.1×** the campaign profit of discounting everyone; served by a Flask API in Docker |
+| **[resume-match](https://github.com/dhananjaypesu/resume-match)** | Scores a resume against a job description the way an ATS reads it, and lists what to fix — CLI, web app and JSON API |
+| **[flask-secure-starter](https://github.com/dhananjaypesu/flask-secure-starter)** | Flask template that is secure by default — CSRF, scrypt, rate limits, CSP, safe uploads; most of its tests check that a specific attack is blocked |
+| **[perihelion](https://github.com/dhananjaypesu/perihelion)** | A small orbital arcade game in TypeScript and canvas — **[play it](https://dhananjaypesu.github.io/perihelion/)** |
+
 ### Tools
 
-- **Languages** Go · Java · Python · C++ · JavaScript · SQL
+- **Languages** Go · C · Python · TypeScript · JavaScript · Java · C++ · SQL
 - **Systems** concurrency and the race detector · profiling · benchmarking · distributed systems · Docker · Linux
-- **Web & data** Node.js · Express · React · PostgreSQL · MongoDB · Redis · pandas · scikit-learn
+- **Web & data** Flask · Node.js · Express · React · PostgreSQL · MongoDB · Redis · pandas · scikit-learn
 
 ### Elsewhere
 
