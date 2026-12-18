@@ -66,6 +66,7 @@ independent error sources, and only one of them is worth spending on.
 
 | Project | What it is |
 |---|---|
+| **[skatesense](https://github.com/dhananjaypesu/skatesense)** | Capstone: recognises figure-skating jumps from video, feeding MediaPipe pose landmarks into a BiLSTM, and flags the frames where technique breaks down. Flask web app |
 | **[minikv](https://github.com/dhananjaypesu/minikv)** | Redis-style key-value store in C11 — hash table from scratch, atomic-rename persistence, tested under AddressSanitizer and UBSan |
 | **[pollcast](https://github.com/dhananjaypesu/pollcast)** | Live polls and audience Q&A for lectures and fests — the room joins by code or QR, results update on every screen in real time |
 | **[churn-retention-ml](https://github.com/dhananjaypesu/churn-retention-ml)** | Churn model that decides *whom to call* on a fixed budget — **2.1×** the campaign profit of discounting everyone; served by a Flask API in Docker |
