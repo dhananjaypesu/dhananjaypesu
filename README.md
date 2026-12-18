@@ -25,7 +25,7 @@ obvious next step rather than something already done.
 |---|---|---|
 | **[lsmdb](https://github.com/dhananjaypesu/lsmdb)** | LSM-tree storage engine — skip-list memtable, CRC'd write-ahead log with torn-tail recovery, bloom-filtered SSTables, leveled compaction, MVCC snapshots | 387K writes/s, 530K reads/s, 4.5× write amplification. Batching one 3 ms fsync across 100 writes raised durable throughput **90×** |
 | **[quarry](https://github.com/dhananjaypesu/quarry)** | SQL database on top of lsmdb — lexer, Pratt parser, binder, access-path selection, volcano executor, transactions | 106K rows/s load, 120K point lookups/s. Order-preserving key encoding is what lets a `WHERE` clause become a byte range |
-| **[raftkv](https://github.com/dhananjaypesu/raftkv)** | Raft consensus from scratch — leader election, log replication, snapshotting, linearizable reads via ReadIndex | **15×** write throughput (322 → 4,870 ops/s) after finding an fsync held inside the consensus lock |
+| **[raftkv](https://github.com/dhananjaypesu/raftkv)** | Raft consensus from scratch — leader election, log replication, snapshotting, linearizable reads via ReadIndex | **15×** write throughput (322 → 4,870 ops/s) after finding an fsync held inside the consensus lock — [the write-up](https://dhananjaypesu.github.io/writing/group-commit/) |
 | **[lodestar](https://github.com/dhananjaypesu/lodestar)** | Approximate nearest-neighbour search — HNSW graphs, product quantization, lock-free concurrent search | Exact top-10 **951×** faster than brute force at 91% recall; still **198×** faster at 100% |
 
 All four are Go with **zero external dependencies**, tested under the race detector in CI.
@@ -82,6 +82,6 @@ independent error sources, and only one of them is worth spending on.
 
 ### Elsewhere
 
-Bengaluru, India · [Website](https://dhananjaypesu.github.io) · [LinkedIn](https://www.linkedin.com/in/dhananjay-narayan-938869444) · [narayandhananjay7@gmail.com](mailto:narayandhananjay7@gmail.com)
+Bengaluru, India · [Website](https://dhananjaypesu.github.io) · [Writing](https://dhananjaypesu.github.io/writing/group-commit/) · [LinkedIn](https://www.linkedin.com/in/dhananjay-narayan-938869444) · [narayandhananjay7@gmail.com](mailto:narayandhananjay7@gmail.com)
 
 Looking for **backend / SDE internship and new-grad** roles.
